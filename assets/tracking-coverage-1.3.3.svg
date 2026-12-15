@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-labelledby="title desc">
+<title id="title">Tactix Studio 1.3.3 — confirmed tracking coverage</title>
+<desc id="desc">Both requests cover source video from 11 to 16 seconds. Individual tracking saved the full five seconds in 35.5 seconds of processing. Two-player tracking saved 4.4 seconds through 15.40, in 49.9 seconds of processing, then requested correction at point 2.</desc>
+<rect width="1280" height="470" rx="26" fill="#101c20"/>
+<g font-family="Arial, sans-serif" fill="#edf0ec">
+<text x="48" y="56" font-size="27" font-weight="700">Tracking coverage · 1.3.3</text>
+<text x="48" y="88" font-size="16" fill="#a8b9b5">Local test · 1080p / 30 fps · i7-9850H · Native CPU · normal video acceleration</text>
+<text x="48" y="160" font-size="22" font-weight="700">One player</text>
+<text x="48" y="190" font-size="16" fill="#a8b9b5">35.5 s processing</text>
+<text x="48" y="275" font-size="22" font-weight="700">Two players</text>
+<text x="48" y="305" font-size="16" fill="#a8b9b5">49.9 s processing</text>
+<g stroke="#32433f" stroke-width="1">
+<path d="M300 118V345M476 118V345M652 118V345M828 118V345M1004 118V345M1180 118V345"/>
+</g>
+<rect x="300" y="145" width="880" height="43" rx="9" fill="#d5ac64"/>
+<text x="322" y="173" font-size="18" fill="#14201c" font-weight="700">Full requested range · 101 keyframes</text>
+<rect x="300" y="258" width="774.4" height="43" rx="9" fill="#d5ac64"/>
+<rect x="1074.4" y="258" width="105.6" height="43" rx="9" fill="#33443e"/>
+<path d="M1074.4 246V315" stroke="#f1d7a7" stroke-width="2"/>
+<text x="322" y="286" font-size="18" fill="#14201c" font-weight="700">Confirmed through 15.40 s · 89 keyframes</text>
+<text x="1074" y="237" font-size="15" fill="#f1d7a7" text-anchor="middle">15.40</text>
+<g font-size="16" fill="#b6c8c0" text-anchor="middle">
+<text x="300" y="340">11 s</text><text x="476" y="340">12 s</text><text x="652" y="340">13 s</text><text x="828" y="340">14 s</text><text x="1004" y="340">15 s</text><text x="1180" y="340">16 s</text>
+</g>
+<text x="300" y="380" font-size="17">Requested source-video range: 11–16 s</text>
+<text x="48" y="428" font-size="17" fill="#b6c8c0">Group result is partial: point 2 needs correction. Processing time and coverage vary by scene and device.</text>
+</g></svg>
